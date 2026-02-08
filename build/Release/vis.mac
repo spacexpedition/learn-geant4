@@ -1,0 +1,7 @@
+/vis/open TSG
+/vis/drawVolume
+/vis/viewer/set/viewpointThetaPhi 45 45
+/vis/scene/add/trajectories smooth
+/vis/modeling/trajectories/create/drawByCharge
+/vis/scene/endOfEventAction accumulate
+/vis/viewer/set/autoRefresh true
